@@ -1,0 +1,46 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/gold_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COPPER_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/copper_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SULFATE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/sulfate"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/glowstone_dust"
+		}
+	}
+}

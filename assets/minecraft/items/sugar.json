@@ -1,0 +1,79 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "TIN_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/tin_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SILVER_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/silver_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ALUMINUM_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/aluminum_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ZINC_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/zinc_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "MAGNESIUM_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/magnesium_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "MAGNESIUM_SALT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/magnesium_salt"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/sugar"
+		}
+	}
+}

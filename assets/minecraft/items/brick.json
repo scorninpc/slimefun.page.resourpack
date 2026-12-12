@@ -1,0 +1,46 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BRONZE_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/bronze_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COPPER_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/copper_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "REDSTONE_ALLOY"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/redstone_alloy"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/brick"
+		}
+	}
+}

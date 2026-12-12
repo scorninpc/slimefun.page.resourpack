@@ -1,0 +1,17 @@
+{
+	"pack": {
+		"name": "Slimefun Resource Pack",
+		"description": [
+			"§7Conheça mais em https://slimefun.page"
+		],
+		"min_format": 46,
+		"max_format": 999,
+		"pack_format": 46,
+		"supported_formats": [46, 999]
+	},
+	"credits":{
+		"Raulh22":"https://www.planetminecraft.com/texture-pack/slimefun-texture-by-raulh22/",
+		"ScornInPC":"https://github.com/ScornInPC"
+	}
+}
+

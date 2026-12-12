@@ -1,0 +1,172 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "PLUTONIUM"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/plutonium"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "NEPTUNIUM"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/neptunium"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "URANIUM"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/uranium"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BOOSTED_URANIUM"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/boosted_uranium"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SYNTHETIC_SAPPHIRE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/synthetic_sapphire"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "RAW_CARBONADO"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/raw_carbonado"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "CARBONADO"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/carbonado"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "CARBON"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/carbon"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COMPRESSED_CARBON"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/compressed_carbon"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "CARBON_CHUNK"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/carbon_chunk"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "NETHER_ICE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/nether_ice"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENRICHED_NETHER_ICE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/enriched_nether_ice"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:special",
+			"base": "minecraft:item/template_skull",
+			"model": {
+				"type": "minecraft:player_head"
+			},
+			"transformation": {
+				"left_rotation": [
+					1,
+					0,
+					0,
+					0
+				],
+				"right_rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"translation": [
+					0.5,
+					0,
+					0.5
+				]
+			}
+		}
+	}
+}

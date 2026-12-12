@@ -1,0 +1,222 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BRASS_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/brass_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ALUMINUM_BRASS_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/aluminum_brass_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ALUMINUM_BRONZE_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/aluminum_bronze_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "CORINTHIAN_BRONZE_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/corinthian_bronze_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GILDED_IRON"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/gilded_iron"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_24K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_24k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_22K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_22k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_20K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_20k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_18K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_18k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_16K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_16k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_14K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_14k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_12K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_12k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_10K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_10k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_8K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_8k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_6K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_6k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GOLD_4K"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/gold_ingots/gold_4k"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BLISTERING_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/blistering_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BLISTERING_INGOT_2"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/blistering_ingot_2"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BLISTERING_INGOT_3"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/radioactive_materials/blistering_ingot_3"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/gold_ingot"
+		}
+	}
+}

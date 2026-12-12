@@ -1,0 +1,35 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "IRON_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/iron_dust"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "LEAD_DUST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/dusts/lead_dust"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/gunpowder"
+		}
+	}
+}

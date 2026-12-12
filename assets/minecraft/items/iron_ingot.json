@@ -1,0 +1,189 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "REINFORCED_ALLOY_INGOT"
+					}
+				},
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/resources/ingots/reinforced_alloy_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SILVER_INGOT"
+					}
+				},
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/resources/ingots/silver_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "HARDENED_METAL_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/hardened_metal_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "DAMASCUS_STEEL_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/damascus_steel_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "STEEL_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/steel_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "DURALUMIN_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/duralumin_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BILLON_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/billon_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SOLDER_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/solder_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "NICKEL_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/nickel_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COBALT_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/cobalt_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "FERROSILICON"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/ferrosilicon"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "TIN_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/tin_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "LEAD_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/lead_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ALUMINUM_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/aluminum_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ZINC_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/zinc_ingot"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "MAGNESIUM_INGOT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/ingots/magnesium_ingot"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/iron_ingot"
+		}
+	}
+}
