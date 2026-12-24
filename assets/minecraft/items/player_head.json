@@ -135,6 +135,28 @@
 					"type": "model",
 					"model": "minecraft:item/resources/valuables/enriched_nether_ice"
 				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BUCKET_OF_OIL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/oil"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BUCKET_OF_FUEL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/resources/valuables/fuel"
+				}
 			}
 		],
 		"fallback": {
