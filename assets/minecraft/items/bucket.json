@@ -1,0 +1,24 @@
+{
+	"model": {
+		"type": "select",
+		"property": "component",
+		"component": "custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "STEEL_THRUSTER"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/steel_thruster"
+				}
+			}
+		],
+		"fallback": {
+			"type": "model",
+			"model": "item/bucket"
+		}
+	}
+}

@@ -157,6 +157,116 @@
 					"type": "model",
 					"model": "minecraft:item/resources/valuables/fuel"
 				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BATTERY"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/battery"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "POWER_CRYSTAL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/power_crystal"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "MAGNET"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/magnet"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ELECTRO_MAGNET"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/electro_magnet"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ELECTRIC_MOTOR"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/electric_motor"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "HEATING_COIL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/heating_coil"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COOLING_UNIT"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/cooling_unit"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ANDROID_MEMORY_CORE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/android_memory_core"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "REACTOR_COLLANT_CELL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/reactor_collant_cell"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "NETHER_ICE_COOLANT_CELL"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/nether_ice_coolant_cell"
+				}
 			}
 		],
 		"fallback": {

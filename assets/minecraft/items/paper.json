@@ -1,0 +1,35 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "REINFORCED_CLOTH"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/reinforced_cloth"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "PLASTIC_SHEET"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/technical_components/plastic_sheet"
+				}
+			}
+		],
+		"fallback": {
+			"type": "model",
+			"model": "item/paper"
+		}
+	}
+}
