@@ -1,0 +1,24 @@
+{
+	"model": {
+		"type": "select",
+		"property": "component",
+		"component": "custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "MAKESHIFT_SMELTERY"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/makeshift_smeltery"
+				}
+			}
+		],
+		"fallback": {
+			"type": "model",
+			"model": "block/blast_furnace"
+		}
+	}
+}
