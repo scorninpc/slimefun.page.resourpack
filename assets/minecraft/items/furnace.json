@@ -1,0 +1,167 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "SMELTERY"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/smeltery"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_1"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_2"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_2"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_3"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_3"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_4"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_4"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_5"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_5"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_6"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_6"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_7"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_7"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_8"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_8"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_9"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_9"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_10"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_10"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ENHANCED_FURNACE_11"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/enhanced_furnace_11"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "REINFORCED_FURNACE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/reinforced_furnace"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "CARBONADO_EDGED_FURNACE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/carbonado_edged_furnace"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:block/furnace"
+		}
+	}
+}

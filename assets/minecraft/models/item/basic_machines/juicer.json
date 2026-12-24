@@ -1,0 +1,7 @@
+{
+    "parent": "item/handheld",
+	"author": "RaulH22",
+    "textures": {
+        "layer0": "minecraft:item/basic_machines/juicer"
+    }
+}

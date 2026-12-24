@@ -1,0 +1,28 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "OUTPUT_CHEST"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/output_chest"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:special",
+			"base": "minecraft:item/chest",
+			"model": {
+				"type": "minecraft:chest",
+				"texture": "minecraft:normal"
+			}
+		}
+	}
+}

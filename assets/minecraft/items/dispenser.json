@@ -1,0 +1,46 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "GRIND_STONE"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/grind_stone"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "ORE_CRUSHER"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/ore_crusher"
+				}
+			},
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "BLOCK_PLACER"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/block_placer"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:block/dispenser"
+		}
+	}
+}

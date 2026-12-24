@@ -1,0 +1,24 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "minecraft:custom_data",
+		"cases": [
+			{
+				"when": {
+					"PublicBukkitValues": {
+						"slimefun:slimefun_item": "COMPRESSOR"
+					}
+				},
+				"model": {
+					"type": "model",
+					"model": "minecraft:item/basic_machines/compressor"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:block/piston_inventory"
+		}
+	}
+}
